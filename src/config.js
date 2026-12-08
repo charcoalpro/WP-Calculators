@@ -1,7 +1,7 @@
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-07T17:45:09.066Z
+ *  Generated:   2026-12-08T17:21:25.220Z
  */
 (function (root, factory) {
   var cfg = factory();
@@ -421,7 +421,7 @@
       {
         "port": "Hong Kong",
         "country": "Hong Kong",
-        "days": 13
+        "days": 14
       },
       {
         "port": "Chennai",
