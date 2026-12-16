@@ -1,9 +1,9 @@
-/*! CCX ccx-app.js — external widget bundle. Generated 2026-12-14T23:44:52.712Z. Do NOT hand-edit. */
+/*! CCX ccx-app.js — external widget bundle. Generated 2026-12-16T01:41:10.010Z. Do NOT hand-edit. */
 /* ---- config.js ---- */
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-14T23:44:52.522Z
+ *  Generated:   2026-12-16T01:41:09.895Z
  */
 (function (root, factory) {
   var cfg = factory();
@@ -579,6 +579,11 @@
         "port": "Casablanca",
         "country": "Morocco",
         "days": 40
+      },
+      {
+        "port": "nador",
+        "country": "Morocco",
+        "days": 32
       },
       {
         "port": "Kathamandu",
