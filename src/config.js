@@ -1,7 +1,7 @@
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-16T01:41:09.895Z
+ *  Generated:   2026-12-17T12:00:01.321Z
  */
 (function (root, factory) {
   var cfg = factory();
@@ -157,7 +157,7 @@
       "SRG-HAM": 3400,
       "SRG-FXT": 3395,
       "SRG-JEA": 8500,
-      "SRG-JED": 7596,
+      "SRG-JED": 7427,
       "SRG-NSA": 4720,
       "SRG-MER": 5200
     },
@@ -183,8 +183,8 @@
         20
       ],
       "SRG-JED": [
-        33,
-        33
+        35,
+        35
       ],
       "SRG-NSA": [
         17,
@@ -196,6 +196,11 @@
       ]
     },
     "freight_by_country": {
+      "SA": {
+        "ft20": 7427,
+        "ft40": 10637,
+        "days": 35
+      },
       "US": {
         "ft20": 7241,
         "ft40": 9071,
@@ -210,11 +215,6 @@
         "ft20": 8500,
         "ft40": 12100,
         "days": 20
-      },
-      "SA": {
-        "ft20": 7596,
-        "ft40": 10137,
-        "days": 33
       },
       "AU": {
         "ft20": 3150,
@@ -471,12 +471,12 @@
       {
         "port": "Ashdod",
         "country": "Israel (Palestine)",
-        "days": 34
+        "days": 45
       },
       {
         "port": "Haifa",
         "country": "Israel (Palestine)",
-        "days": 36
+        "days": 45
       },
       {
         "port": "Genoa",
@@ -501,7 +501,7 @@
       {
         "port": "Aqaba",
         "country": "Jordan",
-        "days": 59
+        "days": 32
       },
       {
         "port": "Mombasa",
@@ -666,7 +666,7 @@
       {
         "port": "Constanca",
         "country": "Romania",
-        "days": 56
+        "days": 45
       },
       {
         "port": "Constanta",
@@ -696,7 +696,7 @@
       {
         "port": "King Abdullah",
         "country": "Saudi Arabia (KSA)",
-        "days": 31
+        "days": 35
       },
       {
         "port": "Riyadh",
@@ -706,7 +706,7 @@
       {
         "port": "Jeddah",
         "country": "Saudi Arabia",
-        "days": 32
+        "days": 35
       },
       {
         "port": "ad dammam",
@@ -922,6 +922,11 @@
         "port": "colon",
         "country": "panama",
         "days": 20
+      },
+      {
+        "port": "helsingborg",
+        "country": "sweden",
+        "days": 34
       },
       {
         "port": "tunis",
