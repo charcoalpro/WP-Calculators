@@ -1,9 +1,9 @@
-/*! CCX ccx-app.js — external widget bundle. Generated 2026-12-20T11:18:29.208Z. Do NOT hand-edit. */
+/*! CCX ccx-app.js — external widget bundle. Generated 2026-12-21T13:42:43.572Z. Do NOT hand-edit. */
 /* ---- config.js ---- */
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-20T11:18:29.024Z
+ *  Generated:   2026-12-21T13:42:43.453Z
  */
 (function (root, factory) {
   var cfg = factory();
@@ -154,7 +154,7 @@
       "inland_per_container": 300
     },
     "freight_per_container": {
-      "SRG-LAX": 7241,
+      "SRG-LAX": 6601,
       "SRG-NYC": 5500,
       "SRG-HAM": 3400,
       "SRG-FXT": 3395,
@@ -165,8 +165,8 @@
     },
     "transit_days": {
       "SRG-LAX": [
-        35,
-        35
+        43,
+        43
       ],
       "SRG-NYC": [
         30,
@@ -198,14 +198,14 @@
       ]
     },
     "freight_by_country": {
+      "US": {
+        "ft20": 6601,
+        "ft40": 8271,
+        "days": 43
+      },
       "SA": {
         "ft20": 7427,
         "ft40": 10637,
-        "days": 35
-      },
-      "US": {
-        "ft20": 7241,
-        "ft40": 9071,
         "days": 35
       },
       "UK": {
@@ -889,6 +889,11 @@
         "port": "miami",
         "country": "United States (USA)",
         "days": 67
+      },
+      {
+        "port": "oakland",
+        "country": "United States (USA)",
+        "days": 43
       },
       {
         "port": "tampa",
