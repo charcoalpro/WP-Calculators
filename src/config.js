@@ -1,7 +1,7 @@
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-21T13:42:43.453Z
+ *  Generated:   2026-12-22T13:05:46.643Z
  */
 (function (root, factory) {
   var cfg = factory();
@@ -152,7 +152,7 @@
       "inland_per_container": 300
     },
     "freight_per_container": {
-      "SRG-LAX": 6601,
+      "SRG-LAX": 9165,
       "SRG-NYC": 5500,
       "SRG-HAM": 3400,
       "SRG-FXT": 3395,
@@ -163,8 +163,8 @@
     },
     "transit_days": {
       "SRG-LAX": [
-        43,
-        43
+        30,
+        30
       ],
       "SRG-NYC": [
         30,
@@ -197,9 +197,9 @@
     },
     "freight_by_country": {
       "US": {
-        "ft20": 6601,
-        "ft40": 8271,
-        "days": 43
+        "ft20": 9165,
+        "ft40": 11598,
+        "days": 30
       },
       "SA": {
         "ft20": 7427,
@@ -856,7 +856,7 @@
       {
         "port": "New York",
         "country": "United States (USA)",
-        "days": 32
+        "days": 30
       },
       {
         "port": "Norfolk",
