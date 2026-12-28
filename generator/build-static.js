@@ -79,6 +79,19 @@ function widgetMount(name, heading, note) {
     "<div data-ccx=\"" + name + "\"></div>";
 }
 
+// Live address of each calculator on charcoal.pro. A slug that is not listed here
+// is published at /tools/<slug>/.
+var LIVE_PATHS = {
+  "container-load": "/shipping/container-load-calculator/",
+  "profit-margin": "/tools/reseller-margin/",
+  "moq-pricing": "/tools/volume-pricing/",
+  "roi-payback": "/tools/roi-calculator/",
+  "spec-comparison": "/tools/specification-comparison/",
+  "production-cost": "/tools/manufacturing-cost-calculator/",
+  "price-check": "/tools/check-shisha-charcoal-quote/"
+};
+function livePath(slug) { return LIVE_PATHS[slug] || "/tools/" + slug + "/"; }
+
 /* ---- JSON-LD (Organization + Person + WebPage + FAQPage + optional Dataset) */
 function schema(o) {
   var personId = (A.person_url || A.org_url || "") + "#greg";
@@ -91,7 +104,7 @@ function schema(o) {
       if (A.person_sameas && A.person_sameas.length) p.sameAs = A.person_sameas;
       return p;
     })(),
-    { "@type": "WebPage", url: "https://charcoal.pro/tools/" + o.slug + "/", name: o.title,
+    { "@type": "WebPage", url: "https://charcoal.pro" + livePath(o.slug), name: o.title,
       author: { "@id": personId }, reviewedBy: { "@id": personId }, publisher: { "@id": orgId },
       dateModified: VISO },
     { "@type": "FAQPage", mainEntity: o.faq.map(function (q) {
