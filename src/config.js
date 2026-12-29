@@ -1,7 +1,7 @@
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-27T12:16:04.074Z
+ *  Generated:   2026-12-29T14:07:35.917Z
  */
 (function (root, factory) {
   var cfg = factory();
