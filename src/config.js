@@ -1,7 +1,7 @@
 /*! CCX config.js — GENERATED from the admin API at build time. Do NOT hand-edit.
  *  Source of truth: the database behind https://id.charcoal.pro/admin/api/config
  *  Regenerate:  node generator/api-adapter.js --write  &&  node generator/build-static.js
- *  Generated:   2026-12-29T14:07:35.917Z
+ *  Generated:   2026-12-30T13:18:01.440Z
  */
 (function (root, factory) {
   var cfg = factory();
@@ -349,11 +349,6 @@
         "days": 48
       },
       {
-        "port": "Alexandria",
-        "country": "Egypt",
-        "days": 39
-      },
-      {
         "port": "Dekheila (Alexandria)",
         "country": "Egypt",
         "days": 40
@@ -362,11 +357,6 @@
         "port": "Port Said West",
         "country": "Egypt",
         "days": 49
-      },
-      {
-        "port": "Sokhan",
-        "country": "Egypt",
-        "days": 35
       },
       {
         "port": "Sokhna",
